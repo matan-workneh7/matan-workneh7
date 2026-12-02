@@ -71,12 +71,7 @@ I'm a student software developer focused on **back-end web development**. I enjo
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=matan-workneh7&show_icons=true&theme=dark&hide_border=false&include_all_commits=false&count_private=false&rank_icon=github&t=20261202" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com/?user=matan-workneh7&theme=dark&hide_border=false&timezone=Africa/Addis_Ababa&disable_animations=true&t=20261202" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matan-workneh7&theme=dark&hide_border=false&layout=compact&langs_count=8&count_private=false" alt="Top languages"/>
 </p>
 
 ---
