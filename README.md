@@ -76,10 +76,6 @@ I'm a student software developer focused on **back-end web development**. I enjo
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2FD3EB/matan-workneh7" alt="Contribution heatmap"/>
-</p>
-
-<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matan-workneh7&theme=dark&hide_border=false&layout=compact&langs_count=8&count_private=false" alt="Top languages"/>
 </p>
 
